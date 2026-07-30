@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var valor = Number(prompt("Informe o valor da compra: "))
+        var metodo = prompt("Informe o método de pagamento (pix, dinheiro ou cartão): ")
+        if (metodo == "pix"){
+            valorfinal = valor * 0.90
+            alert("O valor final foi de: " + valorfinal)
+        }
+        else if (metodo == "dinheiro"){
+            valorfinal = valor * 0.95
+            alert("O valor final foi de:" + valorfinal)
+        }
+        else{
+            alert("O valor final foi de:" + valor)
+        }
+
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
